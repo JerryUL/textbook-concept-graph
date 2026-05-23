@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+.DS_Store
+
+.env
+.env.*
+
+.venv/
+venv/
+env/
+
+cache/
+output/
+pic/
